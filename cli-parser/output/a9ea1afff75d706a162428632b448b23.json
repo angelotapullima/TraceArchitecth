@@ -1,0 +1,198 @@
+{
+  "traceId": "a9ea1afff75d706a162428632b448b23",
+  "operationName": "/api-experiencia-act-dat-col-clientes/get-pdf-data-salesforce",
+  "startTime": "1970-01-01T00:00:00.000Z",
+  "lifelines": [
+    {
+      "id": "L1",
+      "name": "Client/User"
+    },
+    {
+      "id": "L2",
+      "name": "APIM Shared"
+    },
+    {
+      "id": "L3",
+      "name": "Experience API"
+    },
+    {
+      "id": "L4",
+      "name": "Salesforce-API"
+    },
+    {
+      "id": "L5",
+      "name": "PDF Generator API"
+    },
+    {
+      "id": "L6",
+      "name": "Azure Blob Storage"
+    },
+    {
+      "id": "L7",
+      "name": "Security API"
+    },
+    {
+      "id": "L8",
+      "name": "Portal PVP API"
+    },
+    {
+      "id": "L9",
+      "name": "Campaign Client API"
+    }
+  ],
+  "steps": [
+    {
+      "from": "L1",
+      "to": "L2",
+      "action": "/api-experiencia-act-dat-col-clientes/get-pdf-data-salesforce",
+      "duration": 6953.8171,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L2",
+      "to": "L3",
+      "action": "POST /get-pdf-data-salesforce",
+      "duration": 6826,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L3",
+      "to": "L2",
+      "action": "POST /get-pdf-data-salesforce",
+      "duration": 394,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L2",
+      "to": "L4",
+      "action": "/",
+      "duration": 375,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L3",
+      "to": "L2",
+      "action": "POST /get-pdf-data-salesforce",
+      "duration": 575,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L2",
+      "to": "L4",
+      "action": "/",
+      "duration": 555,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L3",
+      "to": "L2",
+      "action": "POST /get-pdf-data-salesforce",
+      "duration": 5201,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L2",
+      "to": "L5",
+      "action": "POST /generate-pdf",
+      "duration": 4489,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L5",
+      "to": "L6",
+      "action": "/plantilla",
+      "duration": 30,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L5",
+      "to": "L6",
+      "action": "/plantilla/colombia/PERFIL_RIESGO_PJ",
+      "duration": 5,
+      "status": "error",
+      "startTime": "1970-01-01T00:00:00.000Z",
+      "errorDetails": "404"
+    },
+    {
+      "from": "L5",
+      "to": "L6",
+      "action": "/plantilla/colombia/PERFIL_RIESGO_PJ.html",
+      "duration": 23,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L5",
+      "to": "L6",
+      "action": "/plantilla/colombia/PERFIL_RIESGO_PJ.html",
+      "duration": 18,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L3",
+      "to": "L7",
+      "action": "POST /auth/validateLastToken",
+      "duration": 12,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L3",
+      "to": "L7",
+      "action": "POST /auth/updateTokensInvalidos",
+      "duration": 10,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L3",
+      "to": "L8",
+      "action": "POST /multiclient-list",
+      "duration": 18,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L3",
+      "to": "L2",
+      "action": "POST /get-pdf-data-salesforce",
+      "duration": 283,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L2",
+      "to": "L4",
+      "action": "/",
+      "duration": 280,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L3",
+      "to": "L2",
+      "action": "POST /get-pdf-data-salesforce",
+      "duration": 257,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    },
+    {
+      "from": "L2",
+      "to": "L9",
+      "action": "POST /colombia/campaigns/clients/get-client-info",
+      "duration": 251,
+      "status": "success",
+      "startTime": "1970-01-01T00:00:00.000Z"
+    }
+  ]
+}

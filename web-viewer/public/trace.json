@@ -1,0 +1,200 @@
+{
+  "traceId": "3a7f2e3669b340ea8a2cc6d9591907c7",
+  "operationName": "/api-experiencia-act-dat-col-clientes/save-pdf-data-sharepoint",
+  "startTime": "1970-01-01T00:00:00.000Z",
+  "lifelines": [
+    {
+      "id": "L1",
+      "name": "Client/User"
+    },
+    {
+      "id": "L2",
+      "name": "APIM Shared"
+    },
+    {
+      "id": "L3",
+      "name": "Experience API"
+    },
+    {
+      "id": "L4",
+      "name": "Security API"
+    },
+    {
+      "id": "L5",
+      "name": "Portal PVP API"
+    },
+    {
+      "id": "L6",
+      "name": "Salesforce-API"
+    },
+    {
+      "id": "L7",
+      "name": "Campaign Client API"
+    },
+    {
+      "id": "L8",
+      "name": "PDF Generator API"
+    },
+    {
+      "id": "L9",
+      "name": "Azure Blob Storage"
+    }
+  ],
+  "steps": [
+    {
+      "from": "L1",
+      "to": "L2",
+      "action": "/api-experiencia-act-dat-col-clientes/save-pdf-data-sharepoint",
+      "duration": 58603.8401,
+      "status": "success"
+    },
+    {
+      "from": "L2",
+      "to": "L3",
+      "action": "POST /save-pdf-data-sharepoint",
+      "duration": 58595,
+      "status": "success"
+    },
+    {
+      "from": "L3",
+      "to": "L4",
+      "action": "POST /auth/validateLastToken",
+      "duration": 12,
+      "status": "success"
+    },
+    {
+      "from": "L3",
+      "to": "L4",
+      "action": "POST /auth/updateTokensInvalidos",
+      "duration": 11,
+      "status": "success"
+    },
+    {
+      "from": "L3",
+      "to": "L5",
+      "action": "POST /multiclient-list",
+      "duration": 18,
+      "status": "success"
+    },
+    {
+      "from": "L3",
+      "to": "L2",
+      "action": "POST /save-pdf-data-sharepoint",
+      "duration": 1248,
+      "status": "success"
+    },
+    {
+      "from": "L2",
+      "to": "L6",
+      "action": "/",
+      "duration": 1234,
+      "status": "success"
+    },
+    {
+      "from": "L3",
+      "to": "L2",
+      "action": "POST /save-pdf-data-sharepoint",
+      "duration": 302,
+      "status": "success"
+    },
+    {
+      "from": "L2",
+      "to": "L7",
+      "action": "POST /colombia/campaigns/clients/get-client-info",
+      "duration": 295,
+      "status": "success"
+    },
+    {
+      "from": "L3",
+      "to": "L2",
+      "action": "POST /save-pdf-data-sharepoint",
+      "duration": 745,
+      "status": "success"
+    },
+    {
+      "from": "L2",
+      "to": "L6",
+      "action": "/",
+      "duration": 726,
+      "status": "success"
+    },
+    {
+      "from": "L3",
+      "to": "L2",
+      "action": "POST /save-pdf-data-sharepoint",
+      "duration": 419,
+      "status": "success"
+    },
+    {
+      "from": "L2",
+      "to": "L6",
+      "action": "/",
+      "duration": 399,
+      "status": "success"
+    },
+    {
+      "from": "L3",
+      "to": "L2",
+      "action": "POST /save-pdf-data-sharepoint",
+      "duration": 3569,
+      "status": "success"
+    },
+    {
+      "from": "L2",
+      "to": "L8",
+      "action": "POST /generate-pdf",
+      "duration": 3104,
+      "status": "success"
+    },
+    {
+      "from": "L8",
+      "to": "L9",
+      "action": "/plantilla",
+      "duration": 4,
+      "status": "success"
+    },
+    {
+      "from": "L8",
+      "to": "L9",
+      "action": "/plantilla/colombia/PERFIL_RIESGO_PJ",
+      "duration": 3,
+      "status": "error",
+      "errorDetails": "404"
+    },
+    {
+      "from": "L8",
+      "to": "L9",
+      "action": "/plantilla/colombia/PERFIL_RIESGO_PJ.html",
+      "duration": 3,
+      "status": "success"
+    },
+    {
+      "from": "L8",
+      "to": "L9",
+      "action": "/plantilla/colombia/PERFIL_RIESGO_PJ.html",
+      "duration": 4,
+      "status": "success"
+    },
+    {
+      "from": "L3",
+      "to": "L2",
+      "action": "POST /save-pdf-data-sharepoint",
+      "duration": 51921,
+      "status": "success"
+    },
+    {
+      "from": "L3",
+      "to": "L2",
+      "action": "POST /save-pdf-data-sharepoint",
+      "duration": 216,
+      "status": "success"
+    },
+    {
+      "from": "L2",
+      "to": "L7",
+      "action": "POST /colombia/save-relation-jeduca-salesforce",
+      "duration": 200,
+      "status": "success"
+    }
+  ]
+}
